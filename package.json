@@ -1,0 +1,16 @@
+{
+  "name": "jitterbit-order-api",
+  "version": "1.0.0",
+  "description": "API para gerenciamento de pedidos - teste teórico Jitterbit",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "Julio Vezu",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}
